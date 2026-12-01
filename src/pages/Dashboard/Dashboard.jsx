@@ -39,10 +39,10 @@ export default function Dashboard() {
               data={data}
               cx="50%"
               cy="50%"
-              innerRadius={50}
+              innerRadius={40}
           
               labelLine={true}
-              outerRadius={56}
+              outerRadius={68}
               fill="#8884d8"
               dataKey="value"
             >
