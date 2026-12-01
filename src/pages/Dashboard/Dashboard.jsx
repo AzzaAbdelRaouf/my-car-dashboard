@@ -32,7 +32,7 @@ export default function Dashboard() {
            <h3 className='text-gray-600 font-semibold '>Hire vs Cancel</h3>
            <span className='text-gray-400 text-xs'>Today</span>
           </div>
-          <div className='w-full h-30'>
+          <div className='w-full h-40 min-w-0'>
            <ResponsiveContainer width="100%" height="100%">
            <PieChart>
             <Pie
@@ -42,7 +42,7 @@ export default function Dashboard() {
               innerRadius={50}
           
               labelLine={true}
-              outerRadius={70}
+              outerRadius={56}
               fill="#8884d8"
               dataKey="value"
             >
