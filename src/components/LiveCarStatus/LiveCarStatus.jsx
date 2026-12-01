@@ -49,7 +49,7 @@ export default function LiveCarStatus() {
                     <span className='lg:hidden text-gray-400 font-medium'>Earning</span>
                     <span>{car.earning}</span>
                 </div>
-                <button className='text-white bg-blue-600 px-4 py-1 rounded w-full lg:w-auto'>Details</button>
+                <button className='text-white bg-blue-600 px-3 whitespace-nowrap py-1 rounded w-full lg:w-auto'>Details</button>
             </div>
         ))}
       

@@ -8,19 +8,19 @@ export default function CarAvailability(){
         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch'>
             <div className='border border-gray-200 flex rounded-lg items-center p-2 text-gray-400 gap-2 w-full'>
                 <i className='fa-solid fa-car text-gray-500'></i>
-                  <span className=' text-gray-700 '>Car Number</span> 
+                  <span className=' text-gray-700 whitespace-nowrap '>Car Number</span> 
                 <i className='fa-solid fa-chevron-down text-gray-400 ml-auto'></i>    
  
             </div>
             <div className='flex border border-gray-200 rounded-lg bg-black-200 items-center p-2 gap-2 w-full'>
                 <i className='fa-regular fa-calendar-check  text-gray-500 '></i>
-                <span className=' text-gray-700 '>Nov 20,2026</span>
+                <span className=' text-gray-700 whitespace-nowrap '>Nov 20,2026</span>
 
                     
             </div>
             <div className='flex border border-gray-200 rounded-lg items-center gap-2 p-2 w-full'>
                 <i className='fa-regular fa-clock text-gray-500  '></i>
-                   <span className=' text-gray-700 '>10 AM</span> 
+                   <span className=' text-gray-700 whitespace-nowrap '>10 AM</span> 
                <i className='fa-solid fa-chevron-down text-gray-400 ml-auto'></i>    
                 
          </div>  
