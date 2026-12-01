@@ -13,16 +13,16 @@ export default function LiveCarStatus() {
           <div className='font-bold text-lg'>Live Car Status </div>
           <button className='text-sm text-gray-500 border px-3 py-1 rounded-md w-fit'>Filter</button>
         </div>
-        <div className='hidden lg:grid grid-cols-7 gap-4 text-gray-400 text-sm mb-4 pb-2 border-b'>
+        <div className='hidden lg:grid grid-cols-7 lg:gap-6 text-gray-400 text-sm mb-4 pb-2 border-b'>
             <div>No.</div>
             <div>Car no</div>
             <div className='col-span-2'>Driver</div>
             <div>Status</div>
-            <div >Earning</div>
+            <div className='lg:pl-3'>Earning</div>
             <div>Details</div>
         </div>
         {cars.map((car,index)=>(
-            <div key={index} className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-3 lg:gap-4 py-4 border-b font-bold text-sm items-center'>
+            <div key={index} className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-3 lg:gap-6 py-4 border-b font-bold text-sm items-center'>
                 <div className='flex items-center justify-between lg:block'>
                     <span className='lg:hidden text-gray-400 font-medium'>No.</span>
                     <span>{car.id}</span>
@@ -45,11 +45,11 @@ export default function LiveCarStatus() {
                       <span className='text-sm font-medium'>{car.status}</span>
                     </div>
                 </div>
-                <div className='flex items-center justify-between lg:block'>
+                <div className='flex items-center justify-between lg:block lg:pl-3'>
                     <span className='lg:hidden text-gray-400 font-medium'>Earning</span>
                     <span>{car.earning}</span>
                 </div>
-                <button className='text-white bg-blue-600 px-3 whitespace-nowrap py-1 rounded w-full lg:w-auto'>Details</button>
+                <button className='text-white bg-blue-600 px-3 whitespace-nowrap py-1.5 rounded w-full lg:w-auto text-center flex justify-center items-center'>Details</button>
             </div>
         ))}
       
